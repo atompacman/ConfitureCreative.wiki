@@ -1,0 +1,1 @@
+Allo. On fait un jeu bientot. Je propose de renforcer notre esprit d'équipe en parlant de nos légumes favoris.

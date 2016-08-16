@@ -1,2 +1,2 @@
-- Bon alors pour le jeu j,avais pense qu'on pourrait faire un truc ou on élève des furrets, dans un parc d'attraction, pour dejeuner.
+- Bon alors pour le jeu j'avais pense qu'on pourrait faire un truc ou on élève des furrets, dans un parc d'attraction, pour dejeuner.
 - Allo. On fait un jeu bientot. Je propose de renforcer notre esprit d'équipe en parlant de nos légumes favoris.
